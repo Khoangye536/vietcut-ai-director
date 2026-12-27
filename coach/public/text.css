@@ -1,0 +1,85 @@
+.tfStrip{display:flex;gap:6px;margin:10px 0 6px}
+.tfStrip .tfOpen{flex:1;height:32px;background:#2f274a;color:#d6c2ff;font-size:12.5px}
+.tfStrip .tfOpen:hover{background:#403368;color:#eee4ff}
+.tfStrip .flat{height:32px}
+.tfSummary{font-size:11.5px;color:#c3b5e6;line-height:1.45;margin:0 2px 8px}
+.tfToggleRow{display:flex;gap:4px;margin:8px 0}
+.tfToggleRow button{flex:1;height:28px;padding:0 6px;font-size:12px;background:#232630;border:1px solid #353845;color:#cfd4e0}
+.tfToggleRow button[aria-pressed=true]{background:#203c37;border-color:#3a8a78;color:var(--mint)}
+.tfColorCard{background:#181b22;border:1px solid #2e3240;border-radius:8px;padding:8px 9px;margin:8px 0}
+.tfColorHead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px;font-size:12px;color:#d6dbe8}
+.tfColorHead code{font-size:11px;color:#9ea6b8;background:#111318;padding:2px 6px;border-radius:4px}
+.tfColorPick{display:flex;align-items:center;gap:6px}
+.tfColorPick input[type=color]{width:28px;height:24px;padding:0;border:1px solid #44495a;border-radius:5px;background:none;cursor:pointer}
+.tfSwatches{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.tfSwatch{height:22px;padding:0;border-radius:5px;border:1.5px solid #3c4152;cursor:pointer;justify-content:center}
+.tfSwatch:hover{transform:scale(1.06);border-color:#fff}
+.tfSwatch[aria-pressed=true]{border-color:var(--mint);box-shadow:0 0 0 1.5px var(--mint)}
+.tfQuickColors{display:flex;align-items:center;gap:8px;margin-top:7px;padding-top:7px;border-top:1px solid #292d3a;font-size:11.5px;color:#b8bfd0}
+.tfQuickColors label{display:flex;align-items:center;gap:4px;cursor:pointer;flex:1}
+.tfQuickColors input[type=color]{width:22px;height:20px;padding:0;border:1px solid #44495a;border-radius:4px;background:none;cursor:pointer}
+.tfFold{border-top:1px solid var(--line);padding:10px 0 4px;margin-top:8px}
+.tfFold summary{cursor:pointer;font-size:12.5px;font-weight:600;color:#d8dce6;list-style:none;display:flex;align-items:center;justify-content:space-between;user-select:none}
+.tfFold summary:after{content:'▾';color:var(--soft);font-size:12px}
+.tfFold[open] summary:after{content:'▴'}
+.tfFold .field{margin:9px 0}
+.tfFold .slider{margin:8px 0 12px}
+.tfNote{font-size:11.5px;color:#a5abbc;line-height:1.45;margin:4px 0 8px}
+.tfApplyAll{margin:8px 0}
+#captions .tfItem,#captionsBehind .tfItem{position:absolute;white-space:pre;line-height:1.15;paint-order:stroke fill;will-change:transform,opacity;pointer-events:auto;cursor:grab;user-select:none}
+#captions .tfItem.tfDragging,#captionsBehind .tfItem.tfDragging{cursor:grabbing}
+#captions > span[data-tid],#captionsBehind > span[data-tid]{pointer-events:auto;cursor:grab;user-select:none}
+#captions .tfItem b,#captionsBehind .tfItem b{font-weight:inherit;display:inline}
+#captions .tfItem .tfHide,#captionsBehind .tfItem .tfHide{display:inline;position:static;visibility:hidden;font-style:inherit}
+.tfSelected{outline:1.5px solid var(--mint);outline-offset:4px;border-radius:3px}
+.tfGizmo{position:absolute;inset:0;pointer-events:none;z-index:4}
+.tfGizmoBox{position:absolute;border:1.5px solid var(--mint);box-shadow:0 0 0 1px #0009;pointer-events:none}
+.tfHandle{position:absolute;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--mint);box-shadow:0 1px 4px #000a;pointer-events:auto;transform:translate(-50%,-50%)}
+.tfHandle[data-tcorner="nw"],.tfHandle[data-tcorner="se"]{cursor:nwse-resize}
+.tfHandle[data-tcorner="ne"],.tfHandle[data-tcorner="sw"]{cursor:nesw-resize}
+.tfRotStem{position:absolute;left:50%;top:100%;width:1.5px;height:22px;background:var(--mint);transform:translateX(-50%);pointer-events:none}
+.tfRotHandle{position:absolute;left:50%;top:calc(100% + 22px);width:22px;height:22px;border-radius:50%;background:#16262a;border:1.5px solid var(--mint);color:var(--mint);display:flex;align-items:center;justify-content:center;font-size:13px;line-height:1;transform:translate(-50%,-50%);cursor:grab;pointer-events:auto;box-shadow:0 2px 6px #000b;user-select:none}
+.tfRotHandle:hover{background:#203f44;color:#fff}
+.tfRotTip{position:absolute;left:50%;top:calc(100% + 40px);transform:translateX(-50%);background:#0e1116e6;border:1px solid #3c4252;color:#e7f9f3;font-size:11px;padding:2px 7px;border-radius:4px;white-space:nowrap;pointer-events:none}
+.tfGuideX,.tfGuideY{position:absolute;pointer-events:none;z-index:3;background:#5eebc299}
+.tfGuideX{left:50%;top:0;bottom:0;width:1px}
+.tfGuideY{top:50%;left:0;right:0;height:1px}
+.tfTrackRow{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}
+.tfTrackRow button{height:30px;font-size:12px;background:#212c38;border:1px solid #3c546d;color:#bfe6ff}
+.tfTrackRow button:hover{background:#283747}
+.tfTrackBadge{font-size:12px;color:#93e8d0;display:flex;align-items:center;justify-content:space-between;gap:6px;margin:4px 0}
+dialog.tfDialog{width:min(960px,96vw);padding:16px 20px 14px;max-height:95dvh;overflow:auto;background:#191b20;border:1px solid #41444f}
+.tfDialog::backdrop{background:#030408ce}
+.tfDialog>.row:first-child{height:27px;margin-bottom:13px}
+.tfDialog h2{font-size:16px;display:flex;align-items:center;gap:10px}
+.tfDialog h2:before{content:'Aa';font-size:12px;font-weight:800;background:#8c6ef5;color:#140e24;border-radius:5px;padding:4px 7px}
+.tfWorkspace{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:18px;border-block:1px solid #353740;padding:14px 0}
+.tfPreviewCol{display:flex;flex-direction:column;gap:9px;min-width:0}
+.tfStage{position:relative;aspect-ratio:16/9;background:radial-gradient(circle at 30% 25%,#262d3d,#11131a 72%);border-radius:9px;border:1px solid #30323a;overflow:hidden;container-type:size;min-height:210px}
+.tfStage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;pointer-events:none}
+.tfStageLayer{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.tfStageLayer .tfItem{position:absolute;white-space:pre;line-height:1.15;paint-order:stroke fill}
+.tfStageLayer .tfItem b{font-weight:inherit}
+.tfStageLayer .tfItem .tfHide{display:inline;position:static;visibility:hidden;font-style:inherit}
+.tfPlayRow{display:flex;align-items:center;gap:10px}
+.tfPlayRow button{height:28px;padding:0 6px}
+.tfPlayRow small{font-size:12px;font-variant-numeric:tabular-nums;color:#cfd3de;white-space:nowrap}
+.tfToolsCol{min-width:0;display:flex;flex-direction:column;gap:10px}
+.tfTabs{display:flex;gap:3px;border-radius:8px;padding:3px;background:#101115}
+.tfTabs button{flex:1;height:30px;font-size:12px;background:none;color:#b0b4c1;border-radius:6px;padding:0 6px}
+.tfTabs button[aria-pressed=true]{background:#393c46;color:#fff}
+.tfPanel{max-height:48vh;overflow:auto;padding-right:4px}
+.tfPresetGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tfPresetCard{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:78px;padding:8px;border-radius:8px;background:#111319;border:1px solid #353846;text-align:center}
+.tfPresetCard:hover{border-color:#69708a;background:#181b24}
+.tfPresetCard[aria-pressed=true]{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint);background:#152522}
+.tfPresetCard .sample{font-size:15px;line-height:1.15;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;paint-order:stroke fill}
+.tfPresetCard small{font-size:11px;color:#aeb4c2}
+.tfMotionGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0 10px}
+.tfMotionGrid button{height:30px;font-size:11.5px;padding:0 6px;background:#232630;border:1px solid #343744;color:#d6dae4}
+.tfMotionGrid button[aria-pressed=true]{background:#203c37;border-color:#3a8a78;color:var(--mint)}
+.tfSubHead{font-size:12px;font-weight:600;color:#b9bfd0;margin:8px 0 4px}
+.tfActions{display:flex;align-items:center;gap:8px;padding-top:13px}
+.tfActions .primary{margin:0;height:34px;padding:0 18px}
+.tfActions label{display:flex;align-items:center;gap:5px;font-size:12px;margin-right:6px;cursor:pointer;white-space:nowrap}
+@media(max-width:860px){.tfWorkspace{grid-template-columns:1fr}.tfPanel{max-height:36vh}}

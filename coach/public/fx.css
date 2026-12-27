@@ -1,0 +1,113 @@
+:root{--fx:#ffbe8d;--fxbg:#402d26}
+#fxPlane{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+nav [data-act=effects]{color:var(--fx)}
+nav [data-act=effects]:hover,.fxOpen:hover{background:#56382c;color:#ffd0ae}
+.fxOpen{background:var(--fxbg);color:var(--fx);font-size:12.5px}
+.fxStrip{display:flex;gap:6px;margin-top:12px}
+.fxStrip .fxOpen{flex:1;height:30px}
+.fxStrip .flat{height:30px}
+.fxSummary{font-size:11.5px;color:#e2bca1;line-height:1.5;margin:7px 3px}
+.fxBadge{font-size:9.5px;color:#372115;background:var(--fx);border-radius:3px;padding:0 4px;line-height:14px;font-style:normal;font-weight:800;letter-spacing:.4px}
+dialog.fxDialog{width:min(990px,97vw);padding:16px 20px 14px;max-height:96dvh;overflow:auto;background:#191b20;border:1px solid #41444f}
+.fxDialog::backdrop{background:#030408ce}
+.fxDialog>.row:first-child{height:27px;margin-bottom:13px}
+.fxDialog h2{font-size:16px;display:flex;align-items:center;gap:10px}
+.fxDialog h2:before{content:'FX';font-size:12px;font-weight:800;letter-spacing:.4px;background:var(--fx);color:#402314;border-radius:5px;padding:4px 6px}
+.fxWorkspace{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(318px,1fr);gap:20px;border-block:1px solid #353740;padding:14px 0}
+.fxWatch{display:flex;flex-direction:column;gap:8px;min-width:0}
+.fxFile,.fxPlayback,.fxActions,#fxLayers,.fxChip,.fxRange,.fxActions label{display:flex;align-items:center;gap:8px}
+.fxFile{font-size:12px;color:#d4d7df}
+.fxFile>span{color:var(--soft);white-space:nowrap;flex-shrink:0;padding-right:8px;border-right:1px solid #41434a}
+.fxFile .filename{flex:1;min-width:0;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#fxCompare{font-size:12px;height:28px;border-color:#464855;padding:0 9px}
+#fxCompare[aria-pressed=true]{color:var(--mint);border-color:#328873;background:#173631}
+.fxStage{position:relative;display:grid;place-items:center;background:#0d0e12;border-radius:9px;border:1px solid #30323a;overflow:hidden;flex:1;min-height:clamp(220px,41vh,425px)}
+#fxScreen{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#fxWait{color:var(--soft);font-size:12px;z-index:1;padding:9px}
+#fxTag{position:absolute;top:9px;left:9px;border:1px solid #ffffff60;background:#090a10bd;color:#fff;font-size:10px;font-weight:650;letter-spacing:.9px;padding:4px 7px;border-radius:4px}
+.fxPlayback{gap:10px}
+.fxPlayback button{padding:0 3px;height:27px}
+#fxClock{font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap;color:#ced2db}
+#fxLayers{min-height:29px;flex-wrap:wrap;gap:6px;color:var(--soft)}
+.fxChip{background:#272a32;gap:0;border:1px solid #414550;border-radius:6px}
+.fxChip button{font-size:12px;border-radius:5px 0 0 5px;height:27px;background:none;padding:0 4px 0 8px;gap:5px;font-weight:500}
+.fxChip button+button{padding:0 6px 0 3px;border-radius:0 5px 5px 0}
+.fxChip button:hover{background:#424650}
+.fxChip small{color:#c3c9d2;font-size:11px}
+.fxChip.isCurrent{background:var(--fxbg);border-color:#906448;color:var(--fx)}
+.fxTools{min-width:0}
+.fxGroups{display:flex;gap:3px;border-radius:8px;padding:3px;background:#101115;margin-bottom:13px}
+.fxGroups button{flex:1;padding:0 4px;height:30px;color:#b0b4c1;gap:2px;font-size:12px;background:none;border-radius:6px}
+.fxGroups button:hover{color:#fff}
+.fxGroups button[aria-pressed=true]{background:#393c46;color:#fff;box-shadow:0 1px 4px #0003}
+.fxList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fxTile{background:#282b34;display:block;position:relative;padding:0;border-radius:8px;overflow:hidden;height:auto;border:1px solid #41444e;text-align:left;min-width:0}
+.fxTile canvas{display:block;width:100%;height:clamp(52px,10vh,94px);object-fit:cover;transition:transform .35s}
+.fxTile:hover canvas{transform:scale(1.06)}
+.fxTile b,.fxTile i{position:absolute;top:6px;border-radius:5px;line-height:20px;text-align:center;width:21px;height:21px}
+.fxTile b{left:6px;background:#101013ad;font-size:15px;font-weight:500}
+.fxTile i{right:6px;background:var(--mint);color:#15352e;display:none;place-items:center}
+.fxTile span{display:block;padding:6px 9px;font-size:12px;background:#242731;position:relative}
+.fxTile[aria-pressed=true]{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+.fxTile[aria-pressed=true] i{display:grid}
+.fxTile[aria-pressed=true] span{background:#1b3b34;color:var(--mint)}
+#fxSettings{margin-top:13px;padding-top:12px;border-top:1px solid #343740;min-height:69px}
+#fxSettings strong{color:var(--fx);font-size:13px}
+#fxSettings p{font-size:12px;margin:6px 0 0;line-height:1.5;color:#b1b6c4}
+.fxRange{gap:12px;margin:0 0 8px}
+.fxRange span{font-size:12px;white-space:nowrap}
+.fxRange output{color:var(--mint);font-size:12px;font-weight:600;min-width:43px;background:#252932;border-radius:5px;padding:5px 4px;text-align:center}
+.fxAngles{display:flex;gap:5px;margin:4px 0 6px}
+.fxAngles button{flex:1;height:26px;font-size:11.5px;padding:0 5px;background:#262a34;border:1px solid #3c4152;color:#d6dce8}
+.fxAngles button[aria-pressed=true]{background:#1b3b34;border-color:var(--mint);color:var(--mint)}
+#fxDetect{height:28px;font-size:12px}
+.fxActions{padding-top:13px}
+.fxActions .primary{margin:0;height:34px;padding:0 18px}
+.fxActions label{font-size:12px;margin-right:10px;gap:4px;cursor:pointer;white-space:nowrap}
+#fxClear{font-size:12px;font-weight:500}
+@media(max-width:1180px){#toolbar .fxOpen{padding:0 7px}.fxDialog .fxGroups button{font-size:11.5px}}
+@media(max-width:969px){
+ nav{display:flex;flex-direction:column;gap:0}
+ nav button{flex:1;min-height:32px;max-height:62px}
+ dialog.fxDialog{padding:10px 12px}
+ .fxWorkspace{grid-template-columns:minmax(0,1fr) minmax(260px,42%);gap:12px;padding:10px 0}
+ .fxGroups{gap:1px;margin-bottom:9px}
+ .fxDialog .fxGroups button{font-size:11px;padding:0 3px}
+ .fxList{gap:7px}
+ .fxFile .filename{display:none}
+ .fxFile{justify-content:space-between}
+ .fxActions{padding-top:9px}
+ .fxTile span{font-size:11.5px;padding:5px 7px}
+ #fxClock{font-size:10px}
+ .fxChip button{font-size:11px;height:23px;padding:0 4px}
+ .fxChip small{font-size:10px}
+ .fxStage{min-height:160px}
+ #toolbar .fxOpen{font-size:11.5px;gap:4px}
+}
+@media(max-height:660px){
+ dialog.fxDialog>.row:first-child{margin-bottom:6px}
+ .fxTile canvas{height:clamp(40px,8vh,60px)}
+ .fxList{gap:6px}
+ .fxGroups{margin-bottom:8px}
+ #fxSettings{margin-top:8px;padding-top:7px;min-height:44px}
+ .fxWorkspace{padding:8px 0}
+ .fxRange{margin-bottom:3px}
+ .fxActions{padding-top:7px}
+ .fxActions .primary,.fxActions button{height:31px}
+}
+@media(max-width:585px){
+ .fxWorkspace{display:block}
+ .fxWatch{gap:4px}
+ .fxStage{flex:none;height:27dvh;min-height:115px}
+ #fxLayers{margin-bottom:8px}
+ .fxList{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fxList:has(> :last-child:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+ .fxTile canvas{height:47px}
+ .fxTile span{font-size:10.5px;padding:5px 1px;text-align:center}
+ .fxActions{position:sticky;bottom:-10px;z-index:5;background:#191b20;padding-bottom:9px;gap:5px}
+ #fxClear span{display:none}
+ .fxActions .primary,.fxActions .sub{padding:0 8px;font-size:12px}
+ .fxActions label{font-size:11px;margin:0}
+ .fxGroups button{height:26px}
+}
+@media(max-width:420px){#toolbar button{padding:0 4px}#toolbar .fxOpen,#toolbar .cutBtn{padding:0 3px}}

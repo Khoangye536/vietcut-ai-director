@@ -1,0 +1,145 @@
+VIETCUT STUDIO   •   Kho hiệu ứng cho Windows
+===========================================
+
+MỞ ỨNG DỤNG
+1. Giải nén toàn bộ thư mục VietCut. Nên đặt ở ổ rộng, ví dụ D:\VietCut.
+2. Nhấp đúp Mo-VietCut.cmd. Trình duyệt mở địa chỉ nội bộ của máy.
+   Nếu trình duyệt không tự mở, sao chép địa chỉ trong cửa sổ máy chủ vào Cốc Cốc,
+   Chrome hoặc Edge. Địa chỉ mặc định là http://127.0.0.1:4178/.
+3. Giữ cửa sổ máy chủ mở. Khi đã xuất xong, nhấn Ctrl+C trong cửa sổ đó để dừng.
+   Có thể tắt màn hình. Máy phải thức để xử lý và việc gập nắp có thể làm máy ngủ.
+
+KHO HIỆU ỨNG
+• Chọn một đoạn video, bấm Kho hiệu ứng ở thanh trên. Chọn Lễ hội hoặc tìm
+  theo tên Việt, tên tiếng Anh hay từ khóa như Snow Drift, Bear Photo Pan.
+  Tim bay, Ảnh lấy liền, Khung đèn lễ hội, Tuyết rơi, Đèn lung linh, Ký ức,
+  Tuyết bay và Bão tuyết là phiên bản riêng của VietCut. Tên gợi ý dùng để tìm.
+• Bấm thẻ để xem thử. Có thể phát, dừng, tua, xem bản gốc và thay thông số.
+  Chưa chọn Áp dụng thì bản dựng chưa đổi. Hủy hoặc Esc để đóng. Ctrl+Z để
+  hoàn tác sau khi áp dụng. Nút sao lưu mục yêu thích trên trình duyệt.
+• Trên V1, chọn mối nối giữa hai đoạn rồi bấm kiểu chuyển để phát lặp.
+  Thời lượng thực tế phụ thuộc hai đoạn. Kiểm tra tổng thời lượng trước khi lưu.
+• Chọn Mặt nạ để cắt hình tròn, bầu dục, tim, sao hoặc kim cương. Ngoài hình
+  sẽ đen trên V1 và trong suốt trên lớp phụ. Dùng thanh kích thước để căn.
+• LUT màu nhận .cube 3D từ 2 đến 65, miền 0 đến 1, tối đa 12 MB mỗi tệp.
+  Nút Quét CapCut tìm LUT trong tài nguyên cài đặt và Cache của máy này.
+  Bản riêng lưu ở data\luts. Giữ thư mục này khi chuyển máy để mở dự án cũ.
+  Nhiều tệp giống nhau chỉ tạo một mục. Không tải thêm gói hoặc chạy mã CapCut.
+  Alexa LogC sang Rec.709 dành cho nguồn LogC. Giảm cường độ trên video thường.
+• Xem thử hình ảnh dùng Canvas, tắt tiếng. Chọn Âm thanh hoặc Giọng nói để
+  nghe riêng. Bản xuất dùng FFmpeg nên màu và chuyển động có thể khác nhẹ.
+  Đánh dấu yêu thích, nhập LUT và quét thư mục chỉ cập nhật thư viện.
+  
+THỬ TRONG MỘT PHÚT
+• Dự án mẫu "Hồ lúc hoàng hôn" có ba cảnh và một bản nhạc do chúng tôi tạo.
+  Bấm Space để xem. Vào Dựng tự động, chọn Sôi động, Điện ảnh hoặc Nhẹ nhàng,
+  bấm Dựng bản nháp rồi xem kết quả. Ctrl+Z để về trạng thái trước.
+• Bắt đầu từ Dự án → Dự án mới để dựng từ đầu. Nếu bạn nhập thẳng vào
+  dự án mẫu, các đoạn đang có trên V1 vẫn được giữ lại.
+  Bấm Tư liệu → Nhập tệp. Giữ Ctrl trong hộp thoại để chọn nhiều tệp.
+  Cách này dùng tệp trực tiếp. Kéo thả từ Explorer sẽ chép vào data\imports.
+• Khi cửa sổ hẹp, bấm Chỉnh ở cột trái để mở bảng thuộc tính của mục đang chọn.
+  Nếu cần thêm không gian, mở địa chỉ trên bằng một cửa sổ trình duyệt riêng.
+
+DỰNG VIDEO
+• Chọn đoạn trên dòng thời gian. Kéo mép xanh để cắt, kéo thân để đổi vị trí.
+  Chọn Đoạn cắt để nhập thời điểm đầu, cuối hoặc thay tốc độ. Video không phát
+  được trong trình duyệt có thể cần Tạo bản xem 720p. Bản xuất luôn lấy từ gốc.
+• Space phát/dừng. Mũi tên trái/phải di chuyển 1/30 giây. S tách tại vạch phát.
+  Delete xóa mục khỏi dòng thời gian. Ctrl+D nhân đôi. Ctrl+Z/Y hoàn tác/làm lại.
+• Chọn 16:9, 9:16, 1:1 hoặc 4:5 trên trình xem. Lấp đầy cắt bớt phần rìa.
+  Vừa khung giữ toàn bộ hình và chèn dải đen khi khác tỉ lệ.
+• 18 hiệu ứng video, 8 chuyển động, 20 chuyển cảnh và tùy chọn cắt thẳng.
+  Có thể xếp tối đa 4 hiệu ứng trên mỗi đoạn. Muốn gỡ một hiệu ứng,
+  chọn lại thẻ rồi tích Gỡ hiệu ứng này khỏi đoạn và xác nhận.
+  Thanh bên phải vẫn cho phép chỉnh thông số trực tiếp sau khi gắn.
+• Trong Âm thanh & SFX, chèn nhạc, lời thoại hoặc 6 âm thanh tổng hợp tại
+  vạch phát. Kéo thân đoạn để dời. Kéo mép để cắt. Để lặp một phần nhạc,
+  cắt đoạn trước, chọn tốc độ rồi bật Lặp đến hết video. Có thể lặp cả SFX.
+  Nút loa chỉ tắt tiếng xem trước. Để bỏ tiếng gốc khi xuất, chọn từng đoạn
+  rồi đặt Âm lượng ở 0%. Điều chỉnh từng lớp nhạc và SFX riêng.
+• Chọn Văn bản → Thêm chữ hoặc Nhập SRT / VTT mã UTF-8. Chọn Kiểu chữ để
+  đổi hình dáng, độ cong, màu và viền. Mục Vào / Ra điều khiển chuyển động.
+  Các đoạn chữ hoặc tiếng trùng thời gian được xếp thành nhiều hàng.
+  Thời gian chữ tính từ đầu dự án. Nên dựng hình trước, thêm phụ đề sau.
+  Kiểm tra dòng chữ dài và ngắt dòng thủ công nếu vượt khung.
+
+TỰ ĐỘNG VÀ PHỤ ĐỀ
+• Dựng một chạm tạo bản ngắn, phối màu, phóng hình và cắt dựa vào nhịp ước tính.
+  Nếu chưa có nhạc nền, chế độ này dùng bản Twilight trong thư mục demo.
+• Cắt theo nhịp nhạc chỉ tách các đoạn theo 4 nhịp để tự sắp xếp sau đó.
+  Bỏ khoảng lặng dùng ngưỡng -36 dB, tối thiểu 0,55 giây. Chọn đoạn nổi bật
+  dùng biến đổi hình và cường độ âm thanh, có thể bỏ sót tình huống quan trọng.
+• Lệnh nhanh nhận một số mẫu tiếng Việt. Ví dụ "video dọc, tốc độ 1.5x,
+  màu điện ảnh", "đen trắng", "âm lượng 40%", "bỏ khoảng lặng". Đây là lệnh
+  có sẵn. Phần dựng không gọi API AI, không cần token.
+• Nhận giọng nói là tùy chọn. Bấm Tạo phụ đề tiếng Việt → Tải Whisper Tiny.
+  Tác vụ này cần Internet một lần, khoảng 78 MB. Ứng dụng kiểm tra SHA-256
+  rồi lưu mô hình vào models. Nếu kết nối bị chặn có thể tải thủ công tại
+  https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin
+  Đặt ggml-tiny.bin, ggml-base.bin hoặc ggml-small.bin đa ngôn ngữ vào models
+  rồi tải lại trang. FFmpeg cần có bộ lọc whisper. Chọn từng đoạn có giọng nói,
+  bấm tạo phụ đề, kiểm tra câu chữ và thời gian. Không có mô hình trong gói ZIP.
+  Mô hình Tiny chạy trên CPU, có thể sai khi ồn, nhạc lớn hoặc giọng khó nghe.
+
+XUẤT VÀ LƯU
+• Xuất video → chọn độ phân giải, fps, chất lượng và Đổi thư mục.
+  MP4 H.264 + AAC, không watermark. Ưu tiên 1080p/30 fps. Máy Intel có thể
+  dùng Quick Sync, nếu không hỗ trợ sẽ thử CPU. 4K dùng bộ lọc Lanczos,
+  không phải phục hồi chi tiết bằng AI. 60 fps có thể lặp khung hình nguồn.
+• V1 quyết định thời lượng dự án. Có thể chồng nhiều lớp video phụ,
+  tối đa 40 đoạn âm thanh riêng, 400 mục chữ và 60 đoạn video chính
+  mỗi lần xuất. Nhiều đoạn 4K có thể tốn RAM, hãy chia nhỏ dự án nếu cần.
+  Màu xem trước trong trình duyệt có thể khác nhẹ với tệp xuất bằng FFmpeg.
+  Phân tích tự động giới hạn 60 phút mỗi đoạn, nhận nhịp trên 120 giây đầu.
+• Mặc định tệp xuất ở thư mục exports. Nên chọn ổ đĩa còn nhiều GB trống.
+  Tên tệp có thêm thời điểm và mã riêng để bảo vệ các bản trước.
+• Dự án lưu tự động ở data\projects, danh sách và đường dẫn gốc ở data\media.json.
+  Không di chuyển video khi đang dựng. Nếu đổi máy, nên bắt đầu dự án mới
+  và nhập lại tư liệu. Không đưa thư mục data cho người khác nếu có dữ liệu riêng.
+• Máy chủ chỉ lắng nghe 127.0.0.1 trên máy hiện tại. Không mở cổng ra Internet.
+
+MÁY WINDOWS KHÁC
+Cần Node.js 22 trở lên và FFmpeg bản đầy đủ 8 trở lên, có ffprobe, libx264
+và bộ lọc ass (libass) trong PATH. Khuyến nghị bản mới có bộ lọc whisper nếu dùng phụ đề AI.
+https://nodejs.org/
+https://ffmpeg.org/download.html
+Bản thử đã được kiểm tra với Node 26 và FFmpeg 9.1 trên Windows.
+Không cần npm install.
+
+DÒNG THỜI GIAN NHIỀU LỚP
+• Chọn Nối đuôi trước khi nhập hoặc bấm tệp. Video nối vào cuối V1. Âm thanh
+  nối sau đoạn cuối trên hàng tiếng đã chọn, mặc định A1. Nếu hàng đó đang
+  lặp hoặc đã kín đến cuối V1, ứng dụng sẽ báo và đặt tiếng ở hàng mới.
+• Lớp dưới đặt video hoặc tiếng tại vạch phát. Khi V1 trống, video đầu tiên
+  luôn làm video chính. Kéo từ thư viện xuống một hàng để đặt trực tiếp.
+• Kéo một đoạn V1 xuống dưới hoặc chọn Hình → Chép xuống lớp dưới.
+  Bản sao tắt tiếng để tránh vọng. Vào Tiếng để chỉnh âm lượng bản sao.
+• Chọn V2 hoặc V3 → Hình để chỉnh khung nhỏ, vị trí, độ đậm và giờ bắt đầu.
+  Kéo thân đoạn để dời, kéo mép để cắt. Phần vượt quá cuối V1 không xuất.
+  Chuyển cảnh áp dụng ở điểm nối trên V1. Chữ hiển thị trên các lớp hình.
+• Bấm mũi tên bên trái từng hàng để thu gọn hoặc mở lại. Nút Thu gọn
+  thao tác với mọi hàng phụ. Hàng FX liên kết tới hiệu ứng của đoạn hình.
+  Các nút này không tắt tiếng, gỡ hiệu ứng hay đổi video xuất.
+• Chọn 1 giây, Ctrl + lăn chuột hoặc phím + / - để thay đổi tỉ lệ thời gian.
+  Nhấn 0 để xem toàn dự án. Khi gần mốc 1/30 giây, vạch tự căn theo mốc.
+  Giữ Alt để bỏ căn. Nhấn ← hoặc → để dịch 1/30 giây, S để tách hàng chọn.
+  Với tiếng lặp, thao tác tách trải các vòng thành những đoạn có thể chỉnh.
+  Ctrl+Z hoàn tác. V1 và thước thời gian luôn ghim khi cuộn dọc.
+
+KIỂM THỬ TỰ ĐỘNG
+Mở PowerShell tại thư mục có Mo-VietCut.cmd rồi chạy
+node tests/run.js
+
+Kết quả đạt là 8/8 suites passed và mã thoát 0. Chạy riêng từng nhóm bằng
+node tests/manager.js  (LUT, bản xem, hủy, áp dụng và hoàn tác)
+node tests/editor.js   (Canvas, chữ, thao tác trên dòng thời gian)
+node tests/audio.js    (Web Audio với thiết bị mô phỏng)
+node tests/media.js    (đo mẫu âm và điểm ảnh sau khi xuất)
+node tests/layers.js   (ba lớp video, thời gian, âm thanh và thứ tự chồng)
+node tests/api.js      (máy chủ thử riêng, lưu và mở dự án, hủy xuất)
+node tests/fx.js       (xếp chồng hiệu ứng, 16:9 và 9:16)
+node tests/check.js    (nhịp, khoảng lặng, xuất 1080p và 4K)
+
+Các bài thử dùng tệp demo hoặc tín hiệu tự tạo. Hãy giữ thư mục demo.
+Xem CapCut-REA.md để biết phạm vi đối chiếu và những bước cần xem, nghe thử.

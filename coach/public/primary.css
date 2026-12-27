@@ -1,0 +1,102 @@
+.speedOpen{margin:12px 0 9px;background:#193842;color:#a1f0ff;font-size:12px;border:1px solid #265261}
+.speedOpen:hover{background:#235362}
+#clipRate{font-size:12px;font-variant-numeric:tabular-nums}
+.mainCamera{margin-bottom:12px;padding:12px;background:#20242d;border:1px solid #343a46;border-radius:10px}
+.steadyBtn{background:#2d3146;color:#d3d9ff;margin-bottom:9px;font-size:12px}
+.steadyBtn:hover{background:#414967}
+.steadyCompare{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.steadyCompare>div{position:relative;border-radius:8px;background:#101116;overflow:hidden}
+.steadyCompare video{display:block;width:100%;height:clamp(160px,34vh,350px);object-fit:contain}
+.steadyCompare b{position:absolute;left:9px;top:9px;font-size:11px;padding:4px 7px;border-radius:5px;background:#0d101acc;color:#f1f3fb}
+.steadyCompare>div+div b{color:#7dffdc}
+.steadyPlayer{display:flex;align-items:center;gap:13px;margin:12px 0}
+.steadyPlayer button{min-width:65px}
+.steadyPlayer input{flex:1}
+.steadyPlayer output{font-size:12px;font-variant-numeric:tabular-nums;color:#c8d3dd}
+.steadyTools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+#steadyHint{font-size:12px;color:#b8c7dc;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#steadyHint b{color:var(--mint)}
+#steadyHint button{font-size:11px;padding:2px 7px;height:24px}
+.steadySplit{position:relative;border-radius:8px;background:#101116;overflow:hidden;height:clamp(170px,32vh,320px);cursor:ew-resize;touch-action:none;user-select:none}
+.steadySplit video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#steadyPrevAfter{clip-path:inset(0 0 0 var(--split,50%))}
+.steadySplit.origOnly #steadyPrevAfter,.steadySplit.origOnly .steadyDiv,.steadySplit.origOnly .steadyTag.after{display:none}
+.steadyDiv{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:#fff;box-shadow:0 0 6px #000c;pointer-events:none}
+.steadyDiv b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:#111;border-radius:99px;font-size:11px;padding:2px 7px;white-space:nowrap}
+.steadyTag{position:absolute;top:8px;font-size:11px;padding:3px 7px;border-radius:5px;background:#0d101acc;color:#f1f3fb;pointer-events:none}
+.steadyTag.before{left:9px}
+.steadyTag.after{right:9px;color:#7dffdc}
+.camTop,.camButtons,.camEase,.camHead,.camPresets,.tempoMeta,.tempoControls,.tempoActions,.tempoScale{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.camTop{font-size:13px}
+#camCount,#camClock,.camEase{color:#bdc7da;font-size:12px}
+.camButtons{margin-top:11px;gap:5px}
+.camButtons button{height:30px;min-width:30px;padding:0 6px;font-size:19px;background:#313744}
+.camButtons [data-act=camMark]{font-size:12px;flex:1;color:#ffdc9b;background:#493d2c}
+.camButtons [aria-pressed=true]{background:#ffdc9b;color:#3c301b}
+.camButtons button:hover,.camPresets button:hover{box-shadow:inset 0 0 0 1px #d7dbef}
+.camHead{margin:9px 0}
+#camClock{min-width:44px;text-align:right}
+.camPresets button{flex:1;font-size:12px;padding:0 5px;height:28px;background:#323948;color:#e0e7fb}
+.camEase select{font-size:12px;padding:5px;flex:1}
+.mainCamera .camClear{font-size:11px;padding:0 4px;margin-top:6px;height:22px;color:#c2cbdd}
+.camHint{font-size:11.5px;color:#a5b0c6;line-height:1.45;margin:6px 0 4px}
+#v1Ghost{position:absolute;z-index:0;pointer-events:none;overflow:visible}
+#v1GhostCanvas{width:100%;height:100%;display:block;opacity:.34;transform-origin:center center;will-change:transform}
+.v1Gizmo{position:absolute;pointer-events:none;z-index:2;overflow:visible}
+.v1FrameBorder{position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.32);pointer-events:none}
+.v1Edge{position:absolute;pointer-events:none;background:rgba(255,212,126,.92);box-shadow:0 0 9px rgba(255,196,88,.55)}
+.v1Edge.l{left:-1px;top:0;bottom:0;width:2px}
+.v1Edge.r{right:-1px;top:0;bottom:0;width:2px}
+.v1Edge.t{top:-1px;left:0;right:0;height:2px}
+.v1Edge.b{bottom:-1px;left:0;right:0;height:2px}
+.v1OverTag{position:absolute;right:0;bottom:-22px;font-size:10.5px;line-height:1;padding:3px 7px;border-radius:99px;background:#191710e0;border:1px solid rgba(255,212,126,.48);color:#ffe2a8;white-space:nowrap;pointer-events:none}
+.v1OverTag.in{right:8px;bottom:8px}
+.v1Box{position:absolute;border:1.5px dashed rgba(114,225,255,.82);box-shadow:0 0 0 1px rgba(0,0,0,.45);pointer-events:none}
+.v1Handle{position:absolute;width:12px;height:12px;border-radius:3px;background:#fff;border:2px solid #59d6ff;box-shadow:0 1px 4px #000b;pointer-events:auto;transform:translate(-50%,-50%)}
+.v1Handle[data-v1corner="nw"],.v1Handle[data-v1corner="se"]{cursor:nwse-resize}
+.v1Handle[data-v1corner="ne"],.v1Handle[data-v1corner="sw"]{cursor:nesw-resize}
+.v1Hud{position:absolute;left:50%;top:10px;transform:translateX(-50%);background:#0c1118e6;border:1px solid #3c5468;color:#d6f5ff;font-size:11.5px;padding:3px 9px;border-radius:99px;white-space:nowrap;pointer-events:none;z-index:4}
+#screen.v1Grab,#frame.v1Grab{cursor:grab}
+#screen.v1Grabbing,#frame.v1Grabbing{cursor:grabbing}
+.reframeBtn{margin-top:9px;height:30px;font-size:12px;background:#1f3b4a;color:#a8ecff;border:1px solid #305c73}
+.reframeBtn:hover{background:#2a4f63;color:#e0f8ff}
+#videoTrack .camDot{position:absolute;bottom:2px;width:15px;height:16px;transform:translateX(-50%);z-index:4;background:none;padding:0}
+#videoTrack .camDot:before{content:"";width:9px;height:9px;background:#ffdc9b;transform:rotate(45deg);border-radius:1px;box-shadow:0 0 0 1px #44311c,0 1px 4px #0009}
+#videoTrack .camDot:hover:before{background:var(--mint)}
+.camFlag{display:flex;color:#a4ffe7;align-items:center}
+.tempoDialog{width:min(700px,96vw);padding:18px 22px;background:#1a1d24;max-height:95dvh}
+.tempoDialog>.row:first-child{margin-bottom:7px}
+.tempoMeta{font-size:13px;color:#c7cdd8}
+#tempoDuration{white-space:nowrap;font-weight:600;color:var(--mint);font-variant-numeric:tabular-nums}
+.tempoMenu{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0}
+.tempoMenu button{height:62px;background:#252933;flex-direction:column;font-size:12px;border:1px solid #393e4b;padding:4px}
+.tempoMenu button:hover{border-color:#7ba69f}
+.tempoMenu button[aria-pressed=true]{background:#173b38;border-color:#57e3c0;color:#96f4d5}
+.tempoMenu svg{width:52px;height:23px;overflow:visible;color:#80e4d1}
+.tempoPlot{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;background:#11141b;border-radius:10px;padding:22px 20px 12px 8px;color:#b2bccc;font-size:11px}
+.tempoAxis{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;margin:-7px 0}
+.tempoScale{grid-column:2}
+#tempoChart{position:relative;height:clamp(110px,25vh,245px);background:linear-gradient(#353c49 1px,transparent 1px) 0 0/100% 33.3333%,linear-gradient(90deg,#242b36 1px,transparent 1px) 0 0/10% 100%;border-right:1px solid #242b36;border-bottom:1px solid #353c49;touch-action:none;cursor:crosshair}
+#tempoChart:before{content:"";position:absolute;left:0;right:0;top:66.6667%;border-bottom:1px dashed #6498a5}
+#tempoPath svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;color:var(--mint);filter:drop-shadow(0 2px 4px #41e6ca52);pointer-events:none}
+#tempoNodes button{position:absolute;transform:translate(-50%,-50%);background:#152725;border:2px solid var(--mint);padding:0;width:15px;height:15px;border-radius:50%;cursor:grab;touch-action:none}
+#tempoNodes button[aria-pressed=true]{background:#ffda8a;border-color:#ffda8a;box-shadow:0 0 0 5px #ffda8a26;z-index:1}
+#tempoNodes button:hover{background:#fff}
+.tempoControls{margin:14px 0 9px;font-size:12px;gap:14px}
+#tempoPoint{white-space:nowrap;min-width:104px}
+#tempoRate{flex:1}
+#tempoValue{min-width:42px;color:var(--mint);font-weight:600}
+.tempoControls button{font-size:12px;height:30px}
+.tempoDialog p{font-size:12px;margin:4px 0}
+#tempoHint{color:#dce2ea}
+.tempoActions{margin-top:14px;flex-wrap:wrap}
+.tempoActions .primary{margin:0;height:35px}
+@media(max-height:700px),(max-width:600px){
+ .tempoDialog{padding:11px 15px}
+ .tempoActions button,.tempoMenu button{font-size:11px;padding:0 6px}
+ .tempoMenu{gap:4px;margin:9px 0}
+ .tempoMenu button{height:49px}
+ .tempoMenu svg{width:35px;height:16px}
+ .tempoControls{gap:6px}
+ .tempoDialog p{font-size:11px}
+}

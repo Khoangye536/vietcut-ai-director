@@ -1,0 +1,38 @@
+const paths={
+ media:'M3 5h7l2 2h9v13H3z M3 10h18',
+ film:'M3 5h18v14H3z M3 9h18M7 5v4m5-4v4m5-4v4M3 15h18m-14 0v4m5-4v4m5-4v4',
+ video:'M2 6h13v12H2z M15 10l7-4v12l-7-4z',
+ music:'M9 17V5l12-2v12M9 9l12-2M9 17a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0M21 15a3.5 3 0 1 1-7 0 3.5 3 0 1 1 7 0',
+ text:'M4 6V4h16v2M12 4v16m-4 0h8',
+ color:'M17 9a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 15a5 5 0 1 1-10 0 5 5 0 1 1 10 0M22 15a5 5 0 1 1-10 0 5 5 0 1 1 10 0',
+ magic:'M14 5l1.8 5.2L21 12l-5.2 1.8L14 19l-1.8-5.2L7 12l5.2-1.8zM5 2v6M2 5h6m-3 11v5m-2.5-2.5h5',
+ undo:'M8 5l-5 5 5 5M3 10h11q6 0 6 6v2',
+ redo:'M16 5l5 5-5 5M21 10H10q-6 0-6 6v2',
+ save:'M6 19a5 5 0 0 1 0-10 7 7 0 0 1 13 1 4.5 4.5 0 0 1 0 9M9 15l3 3 5-6',
+ export:'M12 15V3M7 8l5-5 5 5M4 14v6h16v-6',download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+ plus:'M5 12h14M12 5v14',minus:'M5 12h14',x:'M5 5l14 14M19 5L5 19',down:'M6 9l6 6 6-6',
+ play:'M6 4l13 8-13 8z',pause:'M6 5h3v14H6zM15 5h3v14h-3z',
+ prev:'M5 5v14M19 5L8 12l11 7z',next:'M19 5v14M5 5l11 7-11 7z',
+ full:'M4 9V4h5M15 4h5v5M4 15v5h5M15 20h5v-5',
+ sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14',
+ mute:'M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6',
+ ratio:'M2 5h20v14H2zM6 11V9h3m6 6h3v-2',
+ split:'M9 7a3 3 0 1 1-6 0 3 3 0 1 1 6 0M9 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8.5 8.5L21 20M8.5 15.5L21 4',
+ trash:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7',
+ copy:'M8 8h12v13H8zM4 16H3V3h12v1',
+ reset:'M4 10a8 8 0 1 1 2 8M4 4v6h6',
+ adjust:'M3 7h3m4 0h11M3 17h11m4 0h3M10 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M18 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
+ check:'M4 12l5 5L20 6',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l4 2',
+ edit:'M4 16L16 4l4 4L8 20H4zM14 6l4 4',
+ book:'M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15',
+ grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ fit:'M3 5v14M21 5v14M7 12h10m-7-3-3 3 3 3m4-6 3 3-3 3',
+ wave:'M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4',
+ captions:'M2 5h20v14H2zM6 11h3m4 0h5M6 15h5m4 0h3',
+ help:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M9 9a3 3 0 1 1 4 3q-1 0-1 2M12 17v.3',
+ fx:'M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4zM5 3v4M3 5h4',
+ trans:'M4 6h7v12H4zM13 6h7v12h-7zM9.5 12h5m-2-2 2 2-2 2'
+}
+function I(name,n=18){
+ return '<svg aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 24 24" fill="'+(['play','pause'].includes(name)?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="'+(paths[name]||'')+'"/></svg>'
+}

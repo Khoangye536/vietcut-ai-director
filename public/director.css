@@ -1,0 +1,30 @@
+#modal:has(.vd){width:min(850px,94vw);padding:20px 24px;background:#191c23}
+.vd{font-size:13px;color:#e7ecf4;font-variant-numeric:tabular-nums}
+.vd .vd-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;color:var(--mint)}
+.vd-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.vd-grid section{min-width:0}
+.vd-grid h3{color:var(--mint);font-size:14px}
+.vd-grid section+section{border-left:1px solid var(--line);padding-left:20px}
+.vd-line,.vd-foot,.vd-item,.vd-check{display:flex;align-items:center;gap:9px}
+.vd-line{justify-content:space-between;min-height:30px}
+.vd-panel,.vd-list{background:#111419;border:1px solid #303641;border-radius:10px;line-height:1.7;padding:12px;margin:12px 0}
+.vd input[type=number]{width:78px}
+.vd input[type=checkbox]{width:16px;height:16px;cursor:pointer;flex:none;margin:0}
+.vd-check{margin:14px 0 6px;cursor:pointer}
+.vd-foot{border-top:1px solid #343945;margin-top:10px;padding-top:14px;justify-content:space-between}
+.vd-foot span{color:#b6c1ce;line-height:1.5}
+.vd-foot .primary{margin:0;min-width:158px}
+.vd video{display:block;width:100%;height:clamp(135px,26vh,250px);background:#08090c;border-radius:9px;object-fit:contain}
+.vd-list{height:clamp(180px,43vh,385px);overflow:auto;padding:6px}
+.vd-item{padding:3px 6px}
+.vd-item button{flex:1;justify-content:space-between;background:transparent;height:36px;font-size:13px;color:#bcc7d6}
+.vd-item button:hover{background:#252c39}
+.vd-item button.vd-focus{color:var(--mint);background:#1d3938}
+.vd-item:has(input:not(:checked)) button{opacity:.5}
+.vd-strip{position:relative;height:18px;border-radius:4px;background:#0d1015;margin:10px 1px}
+.vd-strip button{position:absolute;padding:0;transform:translateX(-50%);height:100%;width:4px;border:0;border-radius:2px;background:#5eebc2}
+.vd-strip button.vd-focus{background:white;box-shadow:0 0 0 2px #5eebc255}
+.vd-strip button.vd-skip{opacity:.24}
+.vd #vdDetail{min-height:40px}
+.vd #vdSummary{color:#cad4e1}
+@media(max-width:740px){.vd-grid{grid-template-columns:1fr}.vd-grid section+section{padding:0;border:0}.vd-foot{flex-wrap:wrap}}

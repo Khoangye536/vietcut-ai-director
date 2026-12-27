@@ -1,0 +1,64 @@
+﻿VIETCUT DIRECTOR • BẢN ĐỘC LẬP
+Chạy Mo-VietCut.cmd. Xem DIRECTOR.md để thử hai công cụ trong Dựng tự động.
+
+VIETCUT  •  STUDIO VÀ COACH
+============================
+Xuất dự án CapCut trong VietCut
+• Giải nén vào một thư mục riêng rồi chạy Mo-Xuat-CapCut.cmd. Bạn có thể
+  đặt thư mục trên ổ D. Cần Node.js 20+, FFmpeg và FFprobe như bản Studio.
+  Không cần cài lại hai bản cũ nếu chỉ muốn xuất video.
+• Trong Studio, chọn Xuất dự án CapCut ngay bên trái Xuất video.
+  Để thử ngay, chọn Hoàng hôn · Mẫu VietCut trong danh sách. Khi có tệp
+  bị thiếu, bạn cũng có thể bấm Thử với mẫu VietCut.
+• Lưu bản dựng trong CapCut rồi bấm Quét lại. VietCut tìm bản dựng trong
+  thư mục dự án mặc định trên máy. Với thư mục khác, chọn Mở tệp… rồi
+  chọn draft_content.json. Chỉ dùng dự án và tệp mà bạn có quyền sử dụng.
+• VietCut tìm tên tệp duy nhất trong các thư mục ảnh, phim và tải xuống
+  thường dùng. Kiểm tra mục Đã liên kết. Nếu cần, bấm Tìm trong thư mục…
+  để chọn thư mục khác. Tên giống nhau không đảm bảo nội dung giống nhau.
+• Xuất độc lập có tùy chọn Intel Quick Sync và CPU dự phòng. Hỗ trợ một số
+  mốc vị trí, xoay, tỉ lệ tuyến tính, mặt nạ chuẩn và xấp xỉ đường tốc độ.
+  Dùng Xem thử trước khi xuất. Mẫu chuyển động phức tạp có thể khác.
+• Nếu đường dẫn cũ bị mất hoặc cần thay tư liệu, bấm Chọn lại tệp để chọn
+  nguồn của bạn. Các liên kết thay thế chỉ dùng cho bản dựng hiện tại trong
+  phiên chạy, không được ghi vào CapCut.
+• Kiểm tra từng gợi ý thay thế. Mục không khớp sẽ mặc định bỏ qua hoặc cắt
+  thẳng. Có thể chọn hiệu ứng khác trong danh sách. Xem thử tạo tối đa
+  5 giây quanh điểm nối hoặc hiệu ứng, có thể bật tiếng. Bản xem thử tạm
+  thời được giữ tối đa 15 phút trong khi máy chủ chạy.
+• Chọn 720p, 1080p hoặc 4K. Dùng Đổi thư mục nếu cần lưu ở ổ khác. Bấm
+  Xuất MP4 rồi Mở thư mục. Nút Xuất video cũ vẫn dùng cho dự án Studio.
+• Bộ xuất đọc bản dựng JSON và xử lý trên máy bằng FFmpeg. Hỗ trợ cắt đoạn,
+  khoảng trống, nhiều lớp ảnh/video, tốc độ cố định, vị trí, tỉ lệ, độ mờ,
+  xoay, lật, âm thanh và chữ cơ bản. Tối đa 60 đoạn hình và âm thanh,
+  400 dòng chữ và 24 lớp hiệu ứng độc lập. Bản mã hóa không được hỗ trợ.
+• Các mẫu thay thế là hiệu ứng của VietCut. Không mở khóa Pro hoặc sử dụng
+  bộ hiệu ứng trả phí của CapCut. Mặt nạ, tách nền, mốc chuyển động, kiểu
+  chữ, âm thanh đặc biệt và một số lớp khác có thể thiếu hoặc khác bản gốc.
+  Kiểm tra kết quả trước khi sử dụng. Bản dựng và tệp gốc không bị sửa.
+
+Dựng ảnh và video
+• Kéo JPG/JPEG, PNG, WebP hoặc video vào V1 để nối đuôi. Ảnh dài 5 giây.
+  Thả dưới V1 vào V2 hoặc chọn Lớp dưới rồi bấm vào tư liệu.
+• Kéo từ V1 xuống để chép, giữ nguyên V1. Bản chép tắt âm thanh mặc định.
+  Kéo giữa các hàng phụ để dời, kéo lên V1 để chèn vào mối nối gần nhất.
+  Lớp phụ hiển thị trên hình chính và bị giới hạn bởi thời lượng V1.
+• Chọn mối nối trên V1, mở Kho hiệu ứng rồi chọn Chuyển cảnh hoặc Lễ hội.
+  Chọn thẻ, bấm Xem bản gốc để so sánh, Áp dụng để lưu hoặc Hủy.
+• Xem nhẹ dùng FFmpeg đọc hình trên máy, tối đa 12 hình/giây, không tạo bản
+  sao 720p. Khi trình duyệt không đọc được hình, chế độ này tự kích hoạt.
+  Nếu mất kết nối hãy mở lại máy chủ trong đúng thư mục, bấm Thử lại.
+  Nếu tệp gốc đã di chuyển, khôi phục tệp rồi thử lại. Xuất dùng nguồn gốc.
+  Ảnh được coi như hình tĩnh, chưa giữ kênh trong suốt của PNG hay WebP.
+
+Coach và Studio
+• Dự án liệt kê dự án Studio và Coach. Chọn dự án Coach để mở nguyên bản
+  hoặc tạo bản sao có từng đoạn riêng trong Studio. Với mốc động, hòa trộn
+  hoặc hiệu ứng riêng, dùng kết xuất nếu cần giữ chính xác phần hình và tiếng. Dùng Studio cho timeline đa lớp,
+  hiệu ứng, chuyển cảnh và LUT. Dùng Coach cho các chức năng nâng cao.
+• Chọn đoạn trên Studio → Coach → Chỉnh đoạn đang chọn. Mở bản sao nguồn
+  đã cắt. Dùng xóa nền, chống rung, bám chủ thể hoặc các mốc chuyển động.
+• Trong Coach chọn ↗ Studio để kết xuất thành một đoạn mới, thay nguồn,
+  nối đuôi hoặc chồng lên đoạn khác. Có thể hoàn tác trong Studio.
+  Chỉnh các lớp gốc và các mốc riêng trong dự án Coach.
+• Hướng dẫn chi tiết từng chế độ ở HUONG-DAN.txt và coach\HUONG-DAN.txt.

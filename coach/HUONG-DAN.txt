@@ -1,0 +1,328 @@
+VIETCUT COACH   •   Bản thử 0.9 cho Windows x64
+===========================================
+
+MỞ ỨNG DỤNG
+1. Giải nén toàn bộ thư mục VietCut-Coach. Nên đặt ở ổ rộng, ví dụ D:\VietCut-Coach.
+2. Nhấp đúp Mo-VietCut.cmd. Trình duyệt mở địa chỉ nội bộ của máy.
+   Nếu trình duyệt không tự mở, sao chép địa chỉ trong cửa sổ máy chủ vào Cốc Cốc,
+   Chrome hoặc Edge. Địa chỉ mặc định là http://127.0.0.1:4179/.
+3. Giữ cửa sổ máy chủ mở. Khi đã xuất xong, nhấn Ctrl+C trong cửa sổ đó để dừng.
+   Có thể tắt màn hình. Máy phải thức để xử lý và việc gập nắp có thể làm máy ngủ.
+
+TỐC ĐỘ VÀ MÁY QUAY TRÊN V1
+• Bấm Học dựng → Speed Ramp và keyframe V1 để tập trên video mẫu.
+• Chọn đoạn chính và nhấn R. Thử một trong 5 mẫu, kéo lên để nhanh hơn,
+  kéo xuống để chậm lại. Kéo ngang để đổi thời điểm ở các điểm bên trong.
+  Bấm vào đồ thị để thêm điểm. Hỗ trợ tối đa 12 điểm từ 0,5× đến 2×.
+  Bấm Áp dụng và phát để kiểm tra. Về 1× rồi Áp dụng để bỏ đường cong.
+• Trên V1, có thể nắm trực tiếp hình/video trên trình xem để kéo đổi vị trí
+  (ngay cả ở mức 100%), cuộn chuột trên trình xem để phóng to / thu nhỏ mượt
+  (giữ Shift để chỉnh mịn, giữ Alt bỏ hít 100%), hoặc kéo 4 góc để co giãn từ
+  20% đến 300%. Khung trình xem chính là khung hình xuất MP4 — phần kéo lố ra
+  ngoài khung xuất được hiện mờ phía ngoài kèm viền sáng báo cạnh lố để bạn dễ
+  căn chỉnh. Nhấn K để đặt mốc, chuyển vạch phát rồi kéo/cuộn hình tới vị trí
+  mới để VietCut tự thêm mốc chuyển động. Có tối đa 24 mốc.
+• Bấm hình thoi vàng để nhảy tới mốc rồi nhấn K lần nữa để gỡ mốc.
+  Giữ Alt khi kéo vạch phát trên thước nếu cần bỏ bắt dính.
+• Mốc máy quay đi theo hình gốc khi tách hoặc cắt ngắn. Mốc ngoài
+  khoảng cắt được giữ để nối tiếp chuyển động nếu kéo dài trở lại.
+  Gỡ mốc giữ khung hiện tại và bỏ mọi mốc máy quay của đoạn đang chọn.
+• Hãy kiểm tra lại chữ, lớp phủ và nhạc nền sau khi đổi tốc độ. Các lớp
+  này theo thời gian dự án và có thể bị cắt khi rút ngắn V1. Ctrl+Z để
+  hoàn tác. Tốc độ và âm thanh khi xem trực tiếp chỉ là bản xem trước.
+  Xuất MP4 để giữ đường cong tốc độ và các mốc khi dùng với Concat.
+
+CHỐNG RUNG TRÊN MÁY
+• Chọn đoạn V1 rồi mở Hình ảnh → Chống rung. Nên tách riêng mỗi cảnh quay.
+• Chọn Nhẹ, Vừa, Mạnh hoặc Giữ cố định (tripod, chọn khung đầu hay tại vạch
+  phát cho cảnh máy đứng yên bị rung tay). Ở mục Xử lý viền, chọn Tự phóng
+  để cắt bớt mép hoặc Giữ viền để lấp viền bằng nền mờ phóng to của chính
+  khung hình.
+• Bấm Xem trước 4s & Đo rung để máy tự ước lượng độ rung, gợi ý mức phù hợp
+  và tạo bản xem nhẹ 480p. Kéo vạch trắng để so sánh chia đôi hoặc bấm Xem
+  gốc để bật tắt nhanh trước khi xử lý cả đoạn.
+• VietCut dùng FFmpeg có vidstabdetect và vidstabtransform để đo chuyển động
+  và tạo bản sao H.264 mới. Dùng bản chống rung sẽ giữ các mốc, màu, tốc độ
+  và lớp phủ đang có. Nhấn Gỡ chống rung để quay về bản trước đó. Nếu đã tách
+  nền sau khi chống rung, hãy khôi phục nền trước. Hãy giữ cả hai tệp nếu
+  muốn sửa lại dự án sau này.
+• Đoạn gốc vẫn còn, kể cả khi hủy giữa chừng. Bản sao tạo xong nằm trong
+  Tư liệu ngay cả khi bạn chọn Giữ đoạn gốc. Chống rung không phục hồi
+  chi tiết đã nhòe và có thể làm méo các cảnh lia máy nhanh.
+
+KEYFRAME VÀ MẶT NẠ
+• Thử Học dựng → Keyframe và mặt nạ. Bài thực hành có video mẫu và nút
+  Làm giúp tôi ở từng bước. Trên cửa sổ hẹp, bấm Chỉnh để mở thuộc tính.
+• Bấm L, thêm ảnh hoặc video lên V2–V4 rồi chọn lớp. Đặt vạch phát trong
+  lớp phủ và nhấn K để lưu vị trí ngang, dọc, kích thước và độ hiện.
+  Đổi thời điểm bằng thanh trượt trong Chuyển động rồi kéo hình trên trình
+  xem hoặc chỉnh một trong bốn thông số. VietCut tự ghi mốc mới.
+• Nhấn hình thoi trên dòng thời gian hoặc ‹ / › để quay lại mốc. K tại
+  mốc đang chọn sẽ bỏ mốc đó. Bỏ hết mốc giữ hình tại thời điểm hiện tại.
+  Có thể hoàn tác với Ctrl+Z. Mỗi lớp có tối đa 32 mốc.
+• Đều di chuyển với tốc độ không đổi. Êm hai đầu tăng rồi giảm tốc.
+  Nhảy mốc giữ nguyên giá trị đến mốc tiếp theo. Mỗi lớp chọn một kiểu.
+  Khi lớp chưa có mốc, có thể chọn Lướt ngang, Phóng nhẹ hoặc Hiện dần.
+• Mốc đi theo video lớp phủ khi kéo, cắt hoặc tách. Mốc nằm ngoài phần
+  đã cắt được giữ lại để đường chuyển động không đổi. Hai phần sau tách
+  có thể sửa riêng. Giới hạn 32 tính cả mốc đang ẩn.
+• Mặt nạ gồm Tròn, Bầu dục, Bo góc, Hình thoi và Nửa trái. Đảo vùng đổi
+  phần hiện thành phần ẩn. Mềm mép điều chỉnh độ mờ ở biên. Kiểu mặt nạ áp
+  dụng cho cả lớp. Chọn Toàn khung để bỏ. Xuất MP4 để giữ hiệu ứng.
+• Chuyển động đặt tay hỗ trợ 32 mốc; nếu muốn lớp phủ tự đi theo một đối
+  tượng trong V1, dùng tính năng Bám chủ thể ngay bên dưới.
+
+BÁM CHỦ THỂ
+• Chọn lớp phủ trên V2–V4 rồi bấm Bám theo trong bảng Chuyển động. Kéo
+  khung chữ nhật quanh chủ thể trên trình xem tại vạch phát. Máy chủ sẽ
+  bám chủ thể đó trong đoạn V1 suốt thời gian lớp phủ hiển thị và giữ độ
+  lệch ban đầu giữa lớp phủ với tâm chủ thể.
+• Tích Theo cỡ nếu muốn kích thước lớp phủ thay đổi theo chủ thể. Đường đi
+  được làm mượt và rút gọn thành tối đa 120 mốc bám, hỗ trợ hoàn tác với
+  Ctrl+Z và có thể hủy giữa chừng.
+• Bám theo hoạt động tốt với chủ thể rõ nét, chuyển động vừa phải. Khi bị
+  che khuất lâu, quay ngoắt hoặc nhòe mạnh, máy sẽ dừng và báo thời điểm
+  mất dấu để bạn đặt lại khung hoặc chỉnh tay thêm mốc.
+• Tự bám người trên V1: khi dự án dùng khung 9:16, 1:1 hoặc 4:5, chọn đoạn
+  V1 rồi bấm Tự bám người trong bảng Máy quay · V1. VietCut dùng mô hình
+  tách người sẵn có để tính tâm chủ thể, làm mượt và sinh tối đa 24 mốc
+  máy quay (Phóng to và Tâm ngang) bám theo người. Ctrl+Z để hoàn tác.
+
+LỚP PHỦ VÀ CHUYỂN CẢNH
+• Thử ngay trong Học dựng → Lớp phủ và chuyển cảnh. Bài mẫu dùng khung dọc
+  9:16, một video chính và một lớp video nhỏ.
+• T để mở Chuyển cảnh. Bạn cũng có thể bấm biểu tượng giữa hai đoạn trên V1.
+  Chọn điểm nối, kiểu chuyển và thời lượng từ 0,1 đến 2 giây. Áp dụng và phát
+  sẽ đưa bạn tới ngay trước điểm nối để xem thử hình và tiếng.
+• Có 12 kiểu chuyển gồm Hòa tan, Qua đen, Qua trắng, Quét theo bốn hướng,
+  Trượt theo bốn hướng và Mở tròn. Chọn Cắt thẳng để bỏ chuyển cảnh.
+  Tích Tất cả điểm nối nếu muốn áp dụng cùng kiểu cho cả dòng thời gian.
+• Bật Giữ nguyên thời lượng nếu đã căn chữ hoặc nhạc. VietCut lặp khung
+  cuối đoạn trước và khung đầu đoạn sau để hòa hình quanh điểm cắt. Tiếng
+  gốc đổi ngay tại điểm cắt. Hai đoạn 4 giây vẫn dài 8 giây. Mỗi phía chỉ
+  dùng tối đa 45% đoạn đó. Khi xuất, máy làm tròn theo khung hình và dùng
+  cắt thẳng nếu một trong hai phía không đủ một khung hình.
+  Màu xanh ngọc trên V1 đánh dấu chuyển cảnh giữ thời lượng. Tùy chọn này
+  bật sẵn cho điểm nối chưa thiết lập. Các điểm nối cũ giữ cách ghép cũ.
+  Muốn bỏ chuyển cảnh, chọn Cắt thẳng. Phím S chỉ tách ở ngoài vùng chuyển.
+• Tắt Giữ nguyên thời lượng để chồng hình và hòa tiếng. Hai đoạn 4 giây chuyển trong
+  0,6 giây sẽ tạo video 7,4 giây. Mỗi vùng chồng tối đa 45% đoạn ngắn hơn.
+  Ở điểm nối quá ngắn, ứng dụng dùng cắt thẳng. Khi đổi thứ tự, thiết lập
+  chuyển cảnh đi theo đoạn sau. Nên cắt theo nhạc trước khi thêm chuyển cảnh.
+  Kiểm tra lại thời gian chữ và lớp phủ sau khi thay đổi thời lượng.
+• L để thêm Lớp phủ. Chọn tệp có sẵn hoặc Nhập riêng từ máy. V1 là video
+  chính. V2, V3 và V4 chứa tối đa ba đoạn phủ, mỗi lớp một ảnh hoặc video.
+  Lớp có số lớn hơn nằm trên. Bật hoặc tắt từng lớp bằng biểu tượng con mắt.
+• Kéo hình trong trình xem để đổi vị trí. Kéo thân đoạn phủ trên dòng thời
+  gian để đổi lúc bắt đầu. Kéo hai mép để cắt. Chọn đoạn và bấm Chỉnh khi
+  cửa sổ hẹp để đổi kích thước, vị trí, độ hiện, âm lượng, thứ tự hoặc chọn
+  1 trong 10 chế độ Hòa trộn (Multiply, Screen, Overlay, Soft Light, Hard Light,
+  Darken, Lighten, Color Dodge, Color Burn, Difference) hòa trực tiếp với V1.
+  Tiếng lớp phủ mặc định bằng 0. Vùng hiển thị giới hạn trong video chính.
+• Bấm ổ khóa cạnh V2, V3 hoặc V4 để tránh kéo nhầm, cắt, sửa hoặc xóa lớp.
+  Vẫn có thể xem, ẩn hoặc tạo bản sao. Lớp khóa giữ mốc kể cả khi thu ngắn
+  V1. Nếu nó nằm ngoài video chính, hãy mở khóa và đưa nó về vùng hiển thị.
+• Bật Hít mốc ở góc trái timeline để căn đầu hoặc cuối lớp phủ vào vạch
+  phát, điểm nối hoặc mép lớp khác khi kéo trong phạm vi 8 pixel. Giữ Alt
+  để tạm tắt. Nút này chỉ áp dụng khi kéo lớp phủ trên dòng thời gian.
+• S tách lớp phủ khi còn chỗ. Ctrl+D nhân đôi, Delete bỏ lớp đang chọn,
+  Ctrl+Z hoàn tác. Thêm lớp phủ không thay tệp nguồn.
+• Dự án Concat thử nghiệm không mang theo chuyển cảnh và các lớp phủ này.
+  Xuất MP4 để giữ đủ hình và tiếng. Với ổ hệ thống gần đầy, nên giải nén
+  VietCut vào ổ còn rộng, dùng Nhập tệp thay vì kéo thả và chọn Đổi thư mục
+  khi xuất. Không di chuyển nguồn của các dự án đang làm.
+
+HIỆU ỨNG VIDEO
+1. Chọn một đoạn trên dòng thời gian, bấm Hiệu ứng hoặc nhấn E. Muốn xử lý
+   vài giây, hãy đặt vạch ở hai đầu vùng đó và nhấn S để tách trước.
+2. Chọn một trong năm mẫu Giờ vàng, Băng VHS, Phố đêm, Mơ màng hoặc Hành động.
+   Hoặc tự phối tối đa một hiệu ứng từ mỗi nhóm.
+   • Chuyển động gồm Tiến gần, Lùi xa, Lướt trái, Lướt phải, Nhún nhịp, Rung máy.
+   • Chất ảnh gồm Hạt phim, Tách RGB, TV cũ, Ảnh nâu, Ô vuông, Mờ mềm và
+     Mờ chuyển động (có chỉnh góc hướng 0°–360°).
+   • Ánh sáng gồm Nắng xiên, Cháy phim, Neon, Bokeh, Lăng kính, Tối góc.
+   • Ngoài ra, mục Hình ảnh → Nâng cao chất lượng hỗ trợ Tăng độ nét (CAS),
+     Chống nhấp nháy (Deflicker) và Nội suy khung hình (Hòa khung mượt / MCI
+     cho slow-motion hoặc 60 fps) chạy thuần FFmpeg + Canvas xem trước.
+3. Chọn tên lớp dưới khung xem thử để đổi cường độ từ 0 đến 100%. Bấm dấu ×
+   bên cạnh để bỏ một lớp. Xem gốc giúp so sánh với đoạn trước khi thêm hiệu
+   ứng. Cửa sổ này chỉ chiếu đoạn phim. Chữ và phụ đề xuất hiện ở trình xem
+   chính và được vẽ sau hiệu ứng khi xuất MP4.
+4. Với Nhún nhịp, thêm nhạc nền trước rồi chọn Dò nhịp nhạc. Nút loa bật tiếng
+   của bản xem. Nhịp được ước tính từ đầu bài. Hãy dò lại nếu thay nhạc hoặc
+   thay đổi nhịp thủ công. Dùng cường độ thấp nếu hình rung nhiều.
+5. Bấm Áp dụng để lưu vào đoạn đang chọn. Tích Tất cả các đoạn để thay hiệu
+   ứng trên mọi đoạn bằng bộ vừa chỉnh. Hủy hoặc Esc giữ nguyên bản cũ.
+   Nhãn FX đánh dấu đoạn đã có hiệu ứng. Ctrl+Z hoàn tác.
+6. Bản xem có độ phân giải nhẹ. Mức hạt, viền nhòe và màu có thể khác đôi
+   chút khi xuất bằng FFmpeg. Các lớp hiệu ứng này không đi kèm tệp Concat.
+   Để giữ hiệu ứng khi chuyển sang phần mềm khác, hãy dùng tệp MP4.
+7. Muốn thực hành, mở Học dựng → Phối hiệu ứng.
+
+HỌC DỰNG TRONG VIETCUT
+• Bấm Học dựng và chọn một bài. Mỗi bài mở bản thực hành riêng. Vùng tím chỉ
+  vị trí cần bấm. Có thể tự làm hoặc bấm Làm giúp tôi để xem thao tác.
+• Mười hai bài gồm Bám chủ thể, Phụ đề tự động, Chữ động theo nhịp, Speed Ramp và keyframe V1, keyframe và mặt nạ, lớp phủ và chuyển cảnh, xóa nền chân dung, cắt một cảnh, dựng theo nhạc, chèn tiêu đề, phối hiệu ứng và đóng khung video dọc. Bấm dấu × trong thẻ gợi ý để dừng hướng dẫn.
+• Bài đã học được đánh dấu ở trình duyệt này. Dự án đã sửa nằm trong Dự án.
+  Hướng dẫn dựa trên các bước có sẵn và trạng thái của phần mềm.
+• Để xem thao tác tương tự trong Concat, chọn Học dựng → Học trên Concat.
+
+XÓA NỀN NGƯỜI BẰNG CPU
+1. Thử nhanh bằng Học dựng → Xóa nền chân dung. Với tệp cá nhân, vào Dự án →
+   Dự án mới → Tư liệu → Nhập tệp. Hỗ trợ video và cả JPG, PNG, WebP.
+   Ảnh được tạo thành đoạn 5 giây, cạnh dài tối đa 1920 pixel.
+2. Chọn đoạn có người trên dòng thời gian. Bấm Xóa nền (biểu tượng chân dung
+   màu tím) hoặc Chỉnh → Hình ảnh → Xóa nền người.
+3. Chọn Làm mờ, Nền màu, Video / ảnh, Phông xanh hoặc Trong suốt. Để dùng
+   nền riêng, nhập sẵn tệp đó vào Tư liệu. Nếu nó nằm thêm ở cuối dòng thời
+   gian, có thể chọn đoạn nền rồi bấm Delete. Tệp vẫn còn trong Tư liệu.
+4. Kéo vạch trắng để so sánh. Đổi Khung xem để xem các thời điểm khác nhau.
+   Tăng Ngưỡng tách khi còn dính nền, giảm nếu mất tóc hoặc vai. Chỉnh Mềm
+   mép để giảm răng cưa, Ổn định viền (0–100) để giảm nhấp nháy giữa các khung
+   hình mà vẫn bám chuyển động nhanh, tăng Tinh chỉnh viền tóc (0–100) và chọn
+   Khử ám màu nền ở viền (Tự động / Phông xanh lá / Phông xanh dương) để loại
+   bỏ viền ám màu nền quanh sợi tóc, và bật Làm sắc viền theo ảnh gốc để viền
+   bám sát tóc và vai hơn khi phóng lớn. Chọn Xóa hoặc Giữ rồi tô nếu muốn sửa
+   một vùng cố định trên toàn đoạn. Nét cọ không di chuyển theo người. Bấm lại
+   công cụ để ngừng vẽ hoặc bấm Chia đôi. Mũi tên cong hoàn tác một nét.
+5. Đổi thư mục sang ổ còn rộng rồi bấm Áp dụng cho đoạn. Bản sao MP4 được
+   đặt trên dòng thời gian, giữ âm thanh chính. Muốn trở về, bấm Ctrl+Z hoặc
+   chọn Hình ảnh → Khôi phục nền gốc. Giữ lại cả nguồn và bản đã tách.
+   Riêng Trong suốt xuất WebM VP9 có alpha, không thay đoạn đang chỉnh.
+   Một số trình phát hiển thị vùng trong suốt màu đen. MP4 xuất cuối cùng
+   là video có nền.
+6. Mô hình tách người đã có sẵn. CPU phân tích hình thu nhỏ 256 × 144 ở 12
+   hoặc 24 mẫu/giây. Chế độ 24 phù hợp chuyển động nhanh và tốn thời gian hơn.
+   Thử 5–10 giây trước khi xử lý cảnh dài. Tóc tơ, vật cầm tay, người quá nhỏ
+   hoặc nền gần giống áo có thể bị cắt nhầm. Mô hình chuyên tách người.
+
+CHUYỂN SANG CONCAT (THỬ NGHIỆM)
+• Nút Concat → Lưu dự án Concat tạo thư mục mới với concat.json và
+  project.concat, theo định dạng phiên bản 0.2.14. Mở thư mục đó bằng Concat
+  đã cài nếu có. Giữ nguyên vị trí các tệp gốc. Không gửi thư mục này cho
+  người khác nếu không muốn lộ đường dẫn tệp cá nhân.
+• Có thể đặt cờ yêu cầu Concat tự tách người cho đoạn đã chọn. Nếu đã thay nền
+  trong VietCut thì để ô này trống. Hãy kiểm tra điểm cắt, âm lượng và chữ.
+  Kiểu chữ, màu, tỉ lệ hiển thị và hiệu ứng có thể khác. Đã kiểm tra cấu trúc
+  tệp và mốc thời gian. Chưa xác nhận việc mở bằng ứng dụng Concat thực tế.
+• VietCut chạy độc lập. Gói này không chứa bộ cài hay mã thực thi của Concat.
+  Nếu cần giữ nguyên hình và tiếng khi chuyển, hãy nhập bản MP4 đã xuất.
+
+THỬ TRONG MỘT PHÚT
+• Dự án mẫu "Hồ lúc hoàng hôn" có ba cảnh và một bản nhạc do chúng tôi tạo.
+  Bấm Space để xem. Vào Dựng tự động, chọn Sôi động, Điện ảnh hoặc Nhẹ nhàng,
+  bấm Dựng bản nháp rồi xem kết quả. Ctrl+Z để về trạng thái trước.
+• Chọn Dự án → Dự án mới hoặc nhập video của bạn vào dự án mẫu ban đầu.
+  Bấm Tư liệu → Nhập tệp. Giữ Ctrl trong hộp thoại để chọn nhiều tệp.
+  Cách này dùng tệp trực tiếp. Kéo thả từ Explorer sẽ chép vào data\imports.
+• Khi cửa sổ hẹp, bấm Chỉnh ở cột trái để mở bảng thuộc tính của mục đang chọn.
+  Nếu cần thêm không gian, mở địa chỉ trên bằng một cửa sổ trình duyệt riêng.
+
+DỰNG VIDEO
+• Chọn đoạn trên dòng thời gian. Kéo mép xanh để cắt, kéo thân để đổi vị trí.
+  Chọn Đoạn cắt để nhập thời điểm đầu, cuối hoặc thay tốc độ. Video không phát
+  được trong trình duyệt có thể cần Tạo bản xem 720p. Bản xuất luôn lấy từ gốc.
+• Space phát/dừng. Mũi tên trái/phải di chuyển 1/30 giây. S tách tại vạch phát.
+  Delete xóa mục khỏi dòng thời gian. Ctrl+D nhân đôi. Ctrl+Z/Y hoàn tác/làm lại.
+• Chọn 16:9, 9:16, 1:1 hoặc 4:5 trên trình xem. Lấp đầy cắt bớt phần rìa.
+  Vừa khung giữ toàn bộ hình và chèn dải đen khi khác tỉ lệ.
+• Âm thanh cho phép dùng nhạc riêng, trích tiếng từ video đã nhập, hoặc mở
+  mục Âm thanh → Kho nhạc sẵn để nghe thử và tải nhạc mở Creative Commons
+  (Openverse & Internet Archive, gồm danh mục Việt Nam, Điện ảnh, Chill, Sôi
+  động…) hay nhập thêm kho JSON từ GitHub (data\music-catalog.json). Nhạc đã
+  tải dùng ngoại tuyến hoàn toàn và hỗ trợ Dò nhịp / Cắt theo nhịp như nhạc máy.
+  Nhạc lặp đến hết dự án. Nút loa chỉ tắt tiếng xem trước. Để xuất không có
+  tiếng gốc, chọn từng đoạn → Tiếng → Âm lượng 0%. Gỡ nhạc nếu cần.
+• Chọn Văn bản → Thêm chữ hoặc Nhập SRT / VTT mã UTF-8. Chữ được in vào hình.
+  Có thể kéo trực tiếp chữ trên trình xem để đổi vị trí (tự hít đường giữa),
+  kéo 4 góc để đổi cỡ chữ, kéo nút ↻ để xoay (-180° đến 180°, giữ Shift hít
+  mỗi 15°). Trên dòng thời gian, nắm khối chữ để kéo dời thời điểm hoặc kéo hai
+  mép tím để rút ngắn / kéo dài (hít mốc và hít nhịp nhạc; giữ Alt kéo tự do).
+
+HIỆU ỨNG CHỮ
+• Chọn một dòng chữ rồi bấm Hiệu ứng & Mẫu chữ để mở khung xem thử động, hoặc
+  chỉnh trực tiếp phông Windows, cỡ, màu, đậm/nghiêng, căn lề, viền, bóng và hộp nền.
+• Chọn một trong 10 mẫu dựng sẵn (Phụ đề trắng, Vàng nổi bật, Hộp đen, Neon,
+  Karaoke vàng, Tiêu đề điện ảnh…) hoặc tự phối kiểu vào/ra (Hiện dần, Trượt,
+  Bật nảy, Phóng to, Thu nhỏ, Gõ chữ, Mờ nét→rõ, Xoay nhẹ) và thời lượng vào/ra.
+• Lặp gồm Lắc nhẹ, Thở, Nhún theo nhịp và Bật theo nhịp. Hai kiểu theo nhịp cần
+  thêm nhạc nền và Dò nhịp trước. Karaoke tự tô màu từng từ theo mốc thời gian
+  phụ đề (hoặc chia đều theo độ dài nếu tự gõ).
+• Bấm Áp dụng cho mọi dòng để đồng bộ kiểu và hiệu ứng cho toàn bộ phụ đề.
+  Chữ có hiệu ứng hoặc đang bám chủ thể được xuất bằng ASS/libass; chữ tĩnh giữ
+  nguyên cách xuất cũ.
+• Trong mục Bám chủ thể & Lớp người của bảng thuộc tính chữ, chọn Bám khung
+  hoặc Bám người để dòng chữ đi theo chuyển động trên V1 (tùy chọn Theo cỡ),
+  hoặc bật Chữ nằm sau người để đặt chữ phía sau chủ thể bằng mô hình tách người.
+• Khi tạo phụ đề tự động bằng Whisper, có thể chọn sẵn kiểu chữ hoặc Karaoke
+  từng từ ngay trong hộp thoại để áp dụng cho mọi câu phụ đề trong một lần.
+
+TỰ ĐỘNG VÀ PHỤ ĐỀ
+• Dựng một chạm tạo bản ngắn, phối màu, phóng hình và cắt dựa vào nhịp ước tính.
+  Nếu chưa có nhạc nền, chế độ này dùng bản Twilight trong thư mục demo.
+• Tự bắt beat phân tích cả bài nhạc (tối đa 60 phút), ước lượng nhịp mạnh và
+  hiện vạch nhịp trên dải nhạc (bật/tắt trong thuộc tính Nhạc nền). Khi Hít mốc
+  bật, kéo lớp phủ, kéo vạch phát hoặc nhấn S tách V1 trong phạm vi 8 pixel sẽ
+  tự hít đúng nhịp (giữ Alt để bỏ qua). Cắt V1 theo nhịp hỗ trợ tách mỗi 1, 2
+  hoặc 4 nhịp cho đoạn đang chọn hay cả dòng thời gian, hoàn tác bằng Ctrl+Z.
+  Bỏ khoảng lặng dùng ngưỡng -36 dB, tối thiểu 0,55 giây. Chọn đoạn nổi bật
+  dùng biến đổi hình và cường độ âm thanh, có thể bỏ sót tình huống quan trọng.
+• Lệnh nhanh nhận một số mẫu tiếng Việt. Ví dụ "video dọc, tốc độ 1.5x,
+  màu điện ảnh", "đen trắng", "âm lượng 40%", "bỏ khoảng lặng". Đây là lệnh
+  có sẵn. Phần dựng không gọi API AI, không cần token.
+• Phụ đề Whisper chạy cục bộ trên CPU qua bộ lọc whisper của FFmpeg. Trong mục
+  Văn bản → Tạo phụ đề tự động, có thể tải một lần mô hình Tiny (~78 MB),
+  Base (~148 MB) hoặc Small (~488 MB) đa ngôn ngữ vào thư mục models (đều kiểm
+  tra SHA-256). Hỗ trợ tạo phụ đề cho cả dòng thời gian một lần (bỏ qua đoạn
+  tắt tiếng) hoặc chỉ đoạn đang chọn, tự khớp cắt, tốc độ và Speed Ramp.
+  Phụ đề tự ngắt tối đa 2 dòng (42 ký tự ngang / 28 ký tự dọc 9:16), gộp câu
+  ngắn (<0,7 s), tách câu dài (>6 s) và không chồng thời gian. Mở Bảng sửa phụ
+  đề để sửa từng câu, chỉnh đầu/cuối, tách/gộp, tìm & thay hàng loạt và xuất SRT.
+
+XUẤT VÀ LƯU
+• Xuất video → chọn độ phân giải, fps, chất lượng và Đổi thư mục.
+  MP4 H.264 + AAC, không watermark. Ưu tiên 1080p/30 fps. Máy Intel có thể
+  dùng Quick Sync, nếu không hỗ trợ sẽ thử CPU. 4K dùng bộ lọc Lanczos,
+  không phải phục hồi chi tiết bằng AI. 60 fps có thể lặp khung hình nguồn.
+• Một lớp chính, ba lớp phủ, một nhạc nền và tối đa 400 dòng chữ. Tối đa 60 đoạn
+  mỗi lần xuất. Nhiều đoạn 4K có thể tốn RAM, hãy chia nhỏ dự án nếu cần.
+  Màu xem trước trong trình duyệt có thể khác nhẹ với tệp xuất bằng FFmpeg.
+  Phân tích tự động giới hạn 60 phút mỗi đoạn, nhận nhịp cả bài tới 60 phút.
+• Mặc định tệp xuất ở thư mục exports. Nên chọn ổ đĩa còn nhiều GB trống.
+  Tên tệp có thêm thời điểm và mã riêng để bảo vệ các bản trước.
+• Dự án lưu tự động ở data\projects, danh sách và đường dẫn gốc ở data\media.json.
+  Không di chuyển video khi đang dựng. Nếu đổi máy, nên bắt đầu dự án mới
+  và nhập lại tư liệu. Không đưa thư mục data cho người khác nếu có dữ liệu riêng.
+• Máy chủ chỉ lắng nghe 127.0.0.1 trên máy hiện tại. Không mở cổng ra Internet.
+
+MÁY WINDOWS KHÁC
+Cần Node.js 22 trở lên và FFmpeg bản đầy đủ 8 trở lên, có ffprobe, libx264
+và drawtext trong PATH. WebM cần libvpx-vp9 và libopus. Khuyến nghị bản mới có bộ lọc whisper nếu dùng phụ đề AI.
+https://nodejs.org/
+https://ffmpeg.org/download.html
+Bản thử đã được kiểm tra với Node 26 và FFmpeg 9.1 trên Windows.
+Không cần npm install. Có thể chạy kiểm thử trong thư mục VietCut-Coach bằng
+node tests/check.js
+node tests/api.js
+node tests/coach.js
+node tests/effects.js
+node tests/tracks.js
+node tests/motion.js
+node tests/timeline-ui.js
+node tests/timing.js
+node tests/steady.js
+node tests/matte.js
+node tests/track.js
+node tests/beats.js
+node tests/captions.js
+node tests/textfx.js
+node tests/combo.js
+node tests/text-interact.js
+node tests/audio-intel.js
+node tests/v1-move.js
+node tests/pro-fx.js
+Để tạo video mẫu khung dọc trong exports, chạy node tests/vertical.js
+Để tạo video mẫu 12 giây trong exports, chạy node tests/showreel.js
+Để tự biên dịch lại bộ tách nền, cài MinGW-w64 với g++ rồi chạy
+node portrait/build.js
+Nguồn mô hình và ảnh mẫu nằm ở portrait/NOTICE.txt.

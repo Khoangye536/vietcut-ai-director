@@ -1,0 +1,12 @@
+# Runtime user data, exports & temp artifacts
+data/
+exports/
+coach/data/
+coach/exports/
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+SUBMISSION-DAVOSAI-2027.md

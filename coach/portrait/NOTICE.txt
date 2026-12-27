@@ -1,0 +1,30 @@
+VietCut Coach - bundled model and teaching sample
+
+MediaPipe Selfie Segmentation (landscape), developed by Google.
+Copyright The MediaPipe Authors. Distributed under the Apache License 2.0.
+License text is included in Apache-2.0.txt.
+https://github.com/google-ai-edge/mediapipe
+https://github.com/google-ai-edge/mediapipe/blob/master/docs/solutions/selfie_segmentation.md
+
+The ONNX version was obtained from OpenScreen.
+https://github.com/getopenscreen/openscreen/blob/main/public/mediapipe/selfie_segmentation/selfie_segmentation_landscape.onnx
+landscape.onnx is the unmodified ONNX file under a shorter name.
+SHA-256 daa5d38991b6a013367a9be88cb03229bb01abeee5129707a70a3987511c9e94
+
+Changes for VietCut Coach
+build.js reads this fixed graph and emits network.inc and portrait.bin, with
+weights reordered for the CPU implementation in portrait.cpp. The supplied
+Windows x64 portrait.exe is built from that code. It reads frames from stdin
+and emits masks to stdout. The implementation adds adjustable edge softening,
+temporal smoothing and manual mask corrections. No training was performed.
+
+Demo photograph
+NASA portrait of astronaut Eileen Collins, public domain. Retrieved as the
+astronaut sample from scikit-image and distributed as demo/portrait.jpg.
+https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut
+The photograph is used as a still image for practicing portrait masking.
+No endorsement by NASA, Google, OpenScreen or Concat is implied.
+
+The separate Concat project writer is based on the documented JSON format
+of Concat v0.2.14, https://github.com/jub0t/Concat/tree/v0.2.14 .
+FFmpeg, Node.js and Concat are not bundled.
